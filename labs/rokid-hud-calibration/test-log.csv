@@ -1,0 +1,7 @@
+run_id,distance_m,marker,eye,wearing_position,screenshot_filename,hud_x_px,hud_y_px,target_x_px,target_y_px,notes
+1,0.3,B2,both,normal,,,,,,
+2,0.5,B2,both,normal,,,,,,
+3,1,B2,both,normal,,,,,,
+4,2,B2,both,normal,,,,,,
+5,3,B2,both,normal,,,,,,
+6,5,B2,both,normal,,,,,,
